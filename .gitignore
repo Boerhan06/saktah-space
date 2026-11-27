@@ -1,5 +1,11 @@
-# Dependency directories
+# Dependencies
 node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+next-env.d.ts
 
 # Logs
 *.log
@@ -7,20 +13,14 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Environment and local configurations
+# Environment files
 .env
 .env.local
 .env.*.local
 
-# Operating System Files
+# OS & Editor
 Thumbs.db
 .DS_Store
-
-# Editor directories and files
 .vscode/
 .idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+*.tsbuildinfo
